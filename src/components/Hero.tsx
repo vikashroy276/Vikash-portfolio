@@ -205,7 +205,7 @@ export default function Hero() {
             },
           ]}
         >
-          3 Years of Experience • Play Store Publisher
+          3 Years of Experience
         </Text>
 
         {/* ACTION BUTTON */}
@@ -378,9 +378,6 @@ export default function Hero() {
           >
             <Text style={{ fontSize: 16 }}>🚀</Text>
             <View>
-              <Text style={[styles.badgeTitle, { color: theme.text }]}>
-                Play Store Publisher
-              </Text>
               <Text style={[styles.badgeSub, { color: theme.primary }]}>
                 3 Years Experience
               </Text>
