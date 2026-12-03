@@ -354,15 +354,7 @@ export default function Hero() {
               },
             ]}
           >
-            <Text style={{ fontSize: 16 }}>🤖</Text>
-            <View>
-              <Text style={[styles.badgeTitle, { color: theme.primary }]}>
-                Android Specialist
-              </Text>
-              <Text style={[styles.badgeSub, { color: theme.subText }]}>
-                Kotlin & Compose
-              </Text>
-            </View>
+
           </Animated.View>
 
           {/* FLOATING TECH BADGE 2 (BOTTOM RIGHT) */}
